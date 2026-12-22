@@ -149,11 +149,4 @@ flowchart TD
 
 ---
 
-## 11. Quick Revision
 
-- JavaScript is **dynamically typed** and fundamentally **synchronous**.
-- The **engine** runs the code: V8, SpiderMonkey, JavaScriptCore.
-- **Node.js** runs JavaScript outside the browser.
-- Prefer `const`, use `let` when the value changes, avoid `var`.
-- `var` hoists as `undefined`; `let` and `const` give a `ReferenceError` if used early.
-- Prefer `===` over `==`.
