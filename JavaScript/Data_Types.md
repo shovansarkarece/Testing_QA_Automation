@@ -1,5 +1,5 @@
 
-## 6. Data Types
+## 1. Data Types
 
 ```mermaid
 flowchart TD
